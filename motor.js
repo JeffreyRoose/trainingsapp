@@ -7,7 +7,7 @@ const vrij=(soort,o)=>{ const S=[{s:'poort',naam:{amrap:'AMRAP',emom:'EMOM',inte
   if(soort==='emom')for(let i=1;i<=o.min;i++)S.push({s:'af',vast:1,sec:60,naam:'Minuut '+i,sub:'Minuut '+i+' van '+o.min,det:''});
   if(soort==='interval')for(let i=1;i<=o.ronden;i++){S.push({s:'af',sec:o.werk,naam:'Werk',sub:'Ronde '+i+' van '+o.ronden,det:''});if(i<o.ronden&&o.rust)S.push({s:'rust',sec:o.rust,naam:'Rust',sub:'Ronde '+i+' van '+o.ronden})}
   return S };
-const start=(st,t,licht,nu)=>({t,bij:'week '+T(st,t).w+', dag '+T(st,t).dag,i:0,licht:!!licht,over:{},kg:{},plan:{},test:{},ronden:{},uit:{},basis:0,sinds:null,vooraf:null,begin:nu,pauze:false,extra:0});
+const start=(st,t,licht,nu)=>({t,vs:2,bij:'week '+T(st,t).w+', dag '+T(st,t).dag,i:0,licht:!!licht,over:{},kg:{},plan:{},test:{},ronden:{},uit:{},basis:0,sinds:null,vooraf:null,begin:nu,pauze:false,extra:0});
 const T=(st,t)=>root.TRAININGEN[t];
 const startVrij=(soort,o,nu)=>({vrij:{soort,o},i:0,over:{},kg:{},plan:{},test:{},ronden:{},uit:{},basis:0,sinds:null,vooraf:null,begin:nu,pauze:false,extra:0});
 const stappen=(st,run)=>run.vrij?vrij(run.vrij.soort,run.vrij.o):L.stappen(root.TRAININGEN[run.t],st,run.over,run.licht);
@@ -25,7 +25,7 @@ function klaar(S,run,nu,opts){ // de huidige stap is af
   const s=S[run.i]; opts=opts||{}; if(!s)return run;
   const v=Math.round(Math.min(verstreken(run,nu),duur(s,run))/1000);
   if(!opts.over){
-    if(s.s==='op'){ if(s.meet&&!s.licht)run.uit[s.meet]=v }
+    if(s.s==='op'){ if(s.meet&&!s.licht&&!s.ruil)run.uit[s.meet]=v }
     if(s.s==='optijd')run.uit.optijd=v;
     if(s.s==='set'&&s.kg&&s.i>0&&!s.licht){run.plan[s.k]=s.kg;run.kg[s.k]=run.kgnu&&run.kgnu[s.k]!=null?run.kgnu[s.k]:s.kg}
   }

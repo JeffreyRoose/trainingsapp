@@ -8,13 +8,141 @@ var TRAININGEN=[
   "min": 65,
   "doel": "Beenkracht en conditie op peil houden.",
   "wu": [
-   "5 minuten rustig fietsen op de BikeErg",
-   "10 squats zonder gewicht, 10 uitvalspassen, 10 keer je heupen openen per kant",
-   "Opbouwen met de stang: 20 kg x 8, daarna 60 kg x 5"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig fietsen op de BikeErg",
+     "sec": 300,
+     "hoe": "Trap rustig. Je moet gewoon kunnen praten.",
+     "o": 0,
+     "poort": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Squat zonder gewicht",
+     "reps": "10 keer",
+     "hoe": "Zet je voeten op schouderbreedte. Zak door je knieën alsof je gaat zitten en kom weer omhoog.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Uitvalspas",
+     "reps": "10 keer, 5 per been",
+     "hoe": "Zet een grote stap naar voren. Zak tot je achterste knie bijna de grond raakt en stap terug. Wissel van been.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Knie optillen en naar buiten draaien",
+     "reps": "10 keer per been",
+     "hoe": "Sta op één been en houd je vast. Til je andere knie op tot heuphoogte, draai hem naar buiten en zet je voet weer neer.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Squat met lege stang",
+     "reps": "8 keer",
+     "hoe": "Leg de stang op je bovenrug. Zak rustig door je knieën en kom omhoog. Dit is om warm te worden.",
+     "lift": "squat",
+     "kg": 20,
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Squat met licht gewicht",
+     "reps": "5 keer",
+     "hoe": "Leg de stang op je bovenrug. Zak rustig door je knieën en kom omhoog. Dit is om warm te worden.",
+     "lift": "squat",
+     "kg": 60,
+     "o": 1
+    }
+   ],
+   2
   ],
   "cd": [
-   "4 minuten rustig fietsen",
-   "Rekken: heup, bovenbeen en bil, 45 seconden per kant"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig uitfietsen",
+     "sec": 240,
+     "hoe": "Trap heel licht, zodat je hartslag rustig zakt.",
+     "o": 0
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1,
+     "poort": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je bovenbeen rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Sta op één been en houd je vast. Pak de voet van deze kant en trek je hiel naar je bil.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je bovenbeen rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Sta op één been en houd je vast. Pak de voet van deze kant en trek je hiel naar je bil.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Bil rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Lig op je rug. Leg de enkel van deze kant op je andere knie. Trek je benen rustig naar je toe.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Bil rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Lig op je rug. Leg de enkel van deze kant op je andere knie. Trek je benen rustig naar je toe.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "bl": [
    {
@@ -112,13 +240,126 @@ var TRAININGEN=[
   "min": 55,
   "doel": "Lopen afwisselen met Hyrox-oefeningen.",
   "wu": [
-   "6 minuten rustig op de BikeErg, daarna 2 minuten op de loopband op 8,5 km/u",
-   "10 squats, 10 uitvalspassen, 20 kuitheffingen",
-   "2 keer 20 seconden op 10,5 km/u, met een minuut wandelen ertussen"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig fietsen op de BikeErg",
+     "sec": 360,
+     "hoe": "Trap rustig. Je moet gewoon kunnen praten.",
+     "o": 0,
+     "poort": 1
+    },
+    {
+     "s": "af",
+     "naam": "Rustig hardlopen op de loopband",
+     "sec": 120,
+     "hoe": "Zet de loopband op 8,5 km/u.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Squat zonder gewicht",
+     "reps": "10 keer",
+     "hoe": "Zet je voeten op schouderbreedte. Zak door je knieën alsof je gaat zitten en kom weer omhoog.",
+     "o": 2
+    },
+    {
+     "s": "doe",
+     "naam": "Uitvalspas",
+     "reps": "10 keer, 5 per been",
+     "hoe": "Zet een grote stap naar voren. Zak tot je achterste knie bijna de grond raakt en stap terug. Wissel van been.",
+     "o": 2
+    },
+    {
+     "s": "doe",
+     "naam": "Op je tenen staan",
+     "reps": "20 keer",
+     "hoe": "Kom omhoog op je tenen en zak rustig terug. Houd je ergens aan vast als dat fijn is.",
+     "o": 2
+    },
+    {
+     "s": "af",
+     "naam": "Kort sneller lopen, 1 van 2",
+     "sec": 20,
+     "hoe": "Zet de loopband op 10,5 km/u en loop 20 seconden.",
+     "poort": 1,
+     "o": 2
+    },
+    {
+     "s": "af",
+     "naam": "Wandelen op de loopband",
+     "sec": 60,
+     "hoe": "Zet de loopband op 5 km/u. Zet hem in de laatste 10 tellen weer op 10,5.",
+     "o": 2
+    },
+    {
+     "s": "af",
+     "naam": "Kort sneller lopen, 2 van 2",
+     "sec": 20,
+     "hoe": "Loop 20 seconden op 10,5 km/u.",
+     "o": 2
+    }
+   ],
+   3
   ],
   "cd": [
-   "6 minuten wandelen op de loopband, 5 km/u",
-   "Rekken: kuit en heup, 45 seconden per kant"
+   [
+    {
+     "s": "af",
+     "naam": "Uitwandelen op de loopband",
+     "sec": 360,
+     "hoe": "Zet de loopband op 5 km/u, zonder helling.",
+     "o": 0
+    },
+    {
+     "s": "af",
+     "naam": "Kuit rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Zet je handen tegen de muur en het been van deze kant naar achteren. Houd die knie recht en je hiel op de grond.",
+     "o": 1,
+     "poort": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Kuit rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Zet je handen tegen de muur en het been van deze kant naar achteren. Houd die knie recht en je hiel op de grond.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "bl": [
    {
@@ -190,13 +431,142 @@ var TRAININGEN=[
   "min": 65,
   "doel": "Rug en heupen sterk houden.",
   "wu": [
-   "5 minuten rustig roeien",
-   "10 keer vooroverbuigen met rechte rug, 10 bruggetjes, 20 seconden plank per kant",
-   "Opbouwen met de stang: 60 kg x 5, daarna 80 kg x 5"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig roeien",
+     "sec": 300,
+     "hoe": "Duw eerst met je benen en trek dan met je armen. Je moet gewoon kunnen praten.",
+     "o": 0,
+     "poort": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Vooroverbuigen met rechte rug",
+     "reps": "10 keer",
+     "hoe": "Buig je knieën een beetje. Duw je billen naar achteren en buig voorover met een rechte rug. Kom weer rechtop.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Bruggetje",
+     "reps": "10 keer",
+     "hoe": "Lig op je rug met je voeten plat op de grond. Duw je heupen omhoog, knijp je billen samen en zak rustig terug.",
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Zijplank, linkerkant",
+     "sec": 20,
+     "hoe": "Lig op je linkerzij en steun op je onderarm. Til je heupen op, zodat je lichaam één rechte lijn is.",
+     "poort": 1,
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 5,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Zijplank, rechterkant",
+     "sec": 20,
+     "hoe": "Lig op je rechterzij en steun op je onderarm. Til je heupen op, zodat je lichaam één rechte lijn is.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Deadlift met licht gewicht",
+     "reps": "5 keer",
+     "hoe": "Zet je schenen tegen de stang. Rug recht. Kom rechtop staan en zet de stang rustig terug. Dit is om warm te worden.",
+     "lift": "deadlift",
+     "kg": 60,
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Deadlift, iets zwaarder",
+     "reps": "5 keer",
+     "hoe": "Zet je schenen tegen de stang. Rug recht. Kom rechtop staan en zet de stang rustig terug. Dit is om warm te worden.",
+     "lift": "deadlift",
+     "kg": 80,
+     "o": 1
+    }
+   ],
+   2
   ],
   "cd": [
-   "4 minuten rustig wandelen",
-   "Rekken: hamstrings en bil, 45 seconden per kant; 1 minuut rustig ademen op je rug"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig uitwandelen",
+     "sec": 240,
+     "hoe": "Wandel heel rustig, zodat je hartslag zakt.",
+     "o": 0
+    },
+    {
+     "s": "af",
+     "naam": "Achterkant van je bovenbeen rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Leg de hiel van deze kant op een lage bank, met je been bijna gestrekt. Buig met een rechte rug iets naar voren.",
+     "o": 1,
+     "poort": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Achterkant van je bovenbeen rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Leg de hiel van deze kant op een lage bank, met je been bijna gestrekt. Buig met een rechte rug iets naar voren.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Bil rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Lig op je rug. Leg de enkel van deze kant op je andere knie. Trek je benen rustig naar je toe.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Bil rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Lig op je rug. Leg de enkel van deze kant op je andere knie. Trek je benen rustig naar je toe.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Blijf op je rug liggen",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Rustig ademen op je rug",
+     "sec": 60,
+     "hoe": "Adem rustig in door je neus en langzaam uit.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "bl": [
    {
@@ -282,13 +652,132 @@ var TRAININGEN=[
   "min": 65,
   "doel": "Bovenlichaam trainen en de benen sparen voor dag 5.",
   "wu": [
-   "5 minuten rustig op de SkiErg",
-   "10 schoudercirkels, 10 keer scapula push-up (alleen de schouderbladen bewegen), 10 lichte rows",
-   "Opbouwen: lege stang x 10"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig op de SkiErg",
+     "sec": 300,
+     "hoe": "Trek beide handgrepen van boven naar je heupen en buig een beetje mee. Je moet gewoon kunnen praten.",
+     "o": 0,
+     "poort": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Schouders draaien",
+     "reps": "10 keer",
+     "hoe": "Draai je schouders in grote, rustige rondjes naar achteren.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Schouderbladen naar elkaar",
+     "reps": "10 keer",
+     "hoe": "Ga staan als bij een push-up, met rechte armen. Knijp je schouderbladen naar elkaar en duw ze weer uit elkaar. Je armen blijven recht.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Lichte row met dumbbell",
+     "reps": "10 keer per arm",
+     "hoe": "Pak een lichte dumbbell en steun met je andere hand op een bank. Trek de dumbbell naar je heup en laat hem rustig zakken.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Drukken met lege stang",
+     "reps": "10 keer",
+     "hoe": "Houd de stang voor je schouders en druk hem recht boven je hoofd. Dit is om warm te worden.",
+     "lift": "press",
+     "kg": 20,
+     "o": 1
+    }
+   ],
+   2
   ],
   "cd": [
-   "4 minuten rustig fietsen",
-   "Rekken: borst, schouders en rug (lats), 45 seconden per kant"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig uitfietsen",
+     "sec": 240,
+     "hoe": "Trap heel licht, zodat je hartslag rustig zakt.",
+     "o": 0
+    },
+    {
+     "s": "af",
+     "naam": "Borst rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Zet de onderarm van deze kant tegen een paal, met je elleboog op schouderhoogte. Draai je lichaam er rustig van weg.",
+     "o": 1,
+     "poort": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Borst rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Zet de onderarm van deze kant tegen een paal, met je elleboog op schouderhoogte. Draai je lichaam er rustig van weg.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Schouder rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Strek de arm van deze kant voor je borst langs. Trek hem met je andere hand rustig naar je toe.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Schouder rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Strek de arm van deze kant voor je borst langs. Trek hem met je andere hand rustig naar je toe.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Zijkant van je rug rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Houd met de hand van deze kant een paal vast. Zak met je billen naar achteren, tot je rek voelt.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Zijkant van je rug rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Houd met de hand van deze kant een paal vast. Zak met je billen naar achteren, tot je rek voelt.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "bl": [
    {
@@ -386,13 +875,123 @@ var TRAININGEN=[
   "min": 65,
   "doel": "Uithoudingsvermogen op peil houden. Dit moet echt rustig.",
   "wu": [
-   "5 minuten stevig wandelen",
-   "10 beenzwaaien per kant, 10 uitvalspassen, 20 kuitheffingen",
-   "De eerste kilometer hoort extra rustig te zijn"
+   [
+    {
+     "s": "af",
+     "naam": "Stevig wandelen",
+     "sec": 300,
+     "hoe": "Wandel flink door, zodat je het warm krijgt.",
+     "o": 0,
+     "poort": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Been zwaaien",
+     "reps": "10 keer per been",
+     "hoe": "Houd je ergens aan vast. Zwaai één been rustig naar voren en naar achteren. Doe daarna je andere been.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Uitvalspas",
+     "reps": "10 keer, 5 per been",
+     "hoe": "Zet een grote stap naar voren. Zak tot je achterste knie bijna de grond raakt en stap terug. Wissel van been.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Op je tenen staan",
+     "reps": "20 keer",
+     "hoe": "Kom omhoog op je tenen en zak rustig terug. Houd je ergens aan vast als dat fijn is.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "cd": [
-   "5 minuten wandelen",
-   "Rekken: kuit, bovenbeen en heup, 45 seconden per kant"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig uitwandelen",
+     "sec": 300,
+     "hoe": "Wandel heel rustig, zodat je hartslag zakt.",
+     "o": 0
+    },
+    {
+     "s": "af",
+     "naam": "Kuit rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Zet je handen tegen de muur en het been van deze kant naar achteren. Houd die knie recht en je hiel op de grond.",
+     "o": 1,
+     "poort": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Kuit rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Zet je handen tegen de muur en het been van deze kant naar achteren. Houd die knie recht en je hiel op de grond.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je bovenbeen rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Sta op één been en houd je vast. Pak de voet van deze kant en trek je hiel naar je bil.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je bovenbeen rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Sta op één been en houd je vast. Pak de voet van deze kant en trek je hiel naar je bil.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "bl": [
    {
@@ -463,13 +1062,141 @@ var TRAININGEN=[
   "min": 65,
   "doel": "Beenkracht en conditie op peil houden.",
   "wu": [
-   "5 minuten rustig fietsen op de BikeErg",
-   "10 squats zonder gewicht, 10 uitvalspassen, 10 keer je heupen openen per kant",
-   "Opbouwen met de stang: 20 kg x 8, daarna 60 kg x 5"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig fietsen op de BikeErg",
+     "sec": 300,
+     "hoe": "Trap rustig. Je moet gewoon kunnen praten.",
+     "o": 0,
+     "poort": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Squat zonder gewicht",
+     "reps": "10 keer",
+     "hoe": "Zet je voeten op schouderbreedte. Zak door je knieën alsof je gaat zitten en kom weer omhoog.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Uitvalspas",
+     "reps": "10 keer, 5 per been",
+     "hoe": "Zet een grote stap naar voren. Zak tot je achterste knie bijna de grond raakt en stap terug. Wissel van been.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Knie optillen en naar buiten draaien",
+     "reps": "10 keer per been",
+     "hoe": "Sta op één been en houd je vast. Til je andere knie op tot heuphoogte, draai hem naar buiten en zet je voet weer neer.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Squat met lege stang",
+     "reps": "8 keer",
+     "hoe": "Leg de stang op je bovenrug. Zak rustig door je knieën en kom omhoog. Dit is om warm te worden.",
+     "lift": "squat",
+     "kg": 20,
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Squat met licht gewicht",
+     "reps": "5 keer",
+     "hoe": "Leg de stang op je bovenrug. Zak rustig door je knieën en kom omhoog. Dit is om warm te worden.",
+     "lift": "squat",
+     "kg": 60,
+     "o": 1
+    }
+   ],
+   2
   ],
   "cd": [
-   "4 minuten rustig fietsen",
-   "Rekken: heup, bovenbeen en bil, 45 seconden per kant"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig uitfietsen",
+     "sec": 240,
+     "hoe": "Trap heel licht, zodat je hartslag rustig zakt.",
+     "o": 0
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1,
+     "poort": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je bovenbeen rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Sta op één been en houd je vast. Pak de voet van deze kant en trek je hiel naar je bil.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je bovenbeen rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Sta op één been en houd je vast. Pak de voet van deze kant en trek je hiel naar je bil.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Bil rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Lig op je rug. Leg de enkel van deze kant op je andere knie. Trek je benen rustig naar je toe.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Bil rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Lig op je rug. Leg de enkel van deze kant op je andere knie. Trek je benen rustig naar je toe.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "bl": [
    {
@@ -545,13 +1272,126 @@ var TRAININGEN=[
   "min": 55,
   "doel": "Lopen afwisselen met Hyrox-oefeningen.",
   "wu": [
-   "6 minuten rustig op de BikeErg, daarna 2 minuten op de loopband op 8,5 km/u",
-   "10 squats, 10 uitvalspassen, 20 kuitheffingen",
-   "2 keer 20 seconden op 10,5 km/u, met een minuut wandelen ertussen"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig fietsen op de BikeErg",
+     "sec": 360,
+     "hoe": "Trap rustig. Je moet gewoon kunnen praten.",
+     "o": 0,
+     "poort": 1
+    },
+    {
+     "s": "af",
+     "naam": "Rustig hardlopen op de loopband",
+     "sec": 120,
+     "hoe": "Zet de loopband op 8,5 km/u.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Squat zonder gewicht",
+     "reps": "10 keer",
+     "hoe": "Zet je voeten op schouderbreedte. Zak door je knieën alsof je gaat zitten en kom weer omhoog.",
+     "o": 2
+    },
+    {
+     "s": "doe",
+     "naam": "Uitvalspas",
+     "reps": "10 keer, 5 per been",
+     "hoe": "Zet een grote stap naar voren. Zak tot je achterste knie bijna de grond raakt en stap terug. Wissel van been.",
+     "o": 2
+    },
+    {
+     "s": "doe",
+     "naam": "Op je tenen staan",
+     "reps": "20 keer",
+     "hoe": "Kom omhoog op je tenen en zak rustig terug. Houd je ergens aan vast als dat fijn is.",
+     "o": 2
+    },
+    {
+     "s": "af",
+     "naam": "Kort sneller lopen, 1 van 2",
+     "sec": 20,
+     "hoe": "Zet de loopband op 10,5 km/u en loop 20 seconden.",
+     "poort": 1,
+     "o": 2
+    },
+    {
+     "s": "af",
+     "naam": "Wandelen op de loopband",
+     "sec": 60,
+     "hoe": "Zet de loopband op 5 km/u. Zet hem in de laatste 10 tellen weer op 10,5.",
+     "o": 2
+    },
+    {
+     "s": "af",
+     "naam": "Kort sneller lopen, 2 van 2",
+     "sec": 20,
+     "hoe": "Loop 20 seconden op 10,5 km/u.",
+     "o": 2
+    }
+   ],
+   3
   ],
   "cd": [
-   "6 minuten wandelen op de loopband, 5 km/u",
-   "Rekken: kuit en heup, 45 seconden per kant"
+   [
+    {
+     "s": "af",
+     "naam": "Uitwandelen op de loopband",
+     "sec": 360,
+     "hoe": "Zet de loopband op 5 km/u, zonder helling.",
+     "o": 0
+    },
+    {
+     "s": "af",
+     "naam": "Kuit rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Zet je handen tegen de muur en het been van deze kant naar achteren. Houd die knie recht en je hiel op de grond.",
+     "o": 1,
+     "poort": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Kuit rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Zet je handen tegen de muur en het been van deze kant naar achteren. Houd die knie recht en je hiel op de grond.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "bl": [
    {
@@ -623,13 +1463,142 @@ var TRAININGEN=[
   "min": 65,
   "doel": "Rug en heupen sterk houden.",
   "wu": [
-   "5 minuten rustig roeien",
-   "10 keer vooroverbuigen met rechte rug, 10 bruggetjes, 20 seconden plank per kant",
-   "Opbouwen met de stang: 60 kg x 5, daarna 80 kg x 5"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig roeien",
+     "sec": 300,
+     "hoe": "Duw eerst met je benen en trek dan met je armen. Je moet gewoon kunnen praten.",
+     "o": 0,
+     "poort": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Vooroverbuigen met rechte rug",
+     "reps": "10 keer",
+     "hoe": "Buig je knieën een beetje. Duw je billen naar achteren en buig voorover met een rechte rug. Kom weer rechtop.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Bruggetje",
+     "reps": "10 keer",
+     "hoe": "Lig op je rug met je voeten plat op de grond. Duw je heupen omhoog, knijp je billen samen en zak rustig terug.",
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Zijplank, linkerkant",
+     "sec": 20,
+     "hoe": "Lig op je linkerzij en steun op je onderarm. Til je heupen op, zodat je lichaam één rechte lijn is.",
+     "poort": 1,
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 5,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Zijplank, rechterkant",
+     "sec": 20,
+     "hoe": "Lig op je rechterzij en steun op je onderarm. Til je heupen op, zodat je lichaam één rechte lijn is.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Deadlift met licht gewicht",
+     "reps": "5 keer",
+     "hoe": "Zet je schenen tegen de stang. Rug recht. Kom rechtop staan en zet de stang rustig terug. Dit is om warm te worden.",
+     "lift": "deadlift",
+     "kg": 60,
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Deadlift, iets zwaarder",
+     "reps": "5 keer",
+     "hoe": "Zet je schenen tegen de stang. Rug recht. Kom rechtop staan en zet de stang rustig terug. Dit is om warm te worden.",
+     "lift": "deadlift",
+     "kg": 80,
+     "o": 1
+    }
+   ],
+   2
   ],
   "cd": [
-   "4 minuten rustig wandelen",
-   "Rekken: hamstrings en bil, 45 seconden per kant; 1 minuut rustig ademen op je rug"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig uitwandelen",
+     "sec": 240,
+     "hoe": "Wandel heel rustig, zodat je hartslag zakt.",
+     "o": 0
+    },
+    {
+     "s": "af",
+     "naam": "Achterkant van je bovenbeen rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Leg de hiel van deze kant op een lage bank, met je been bijna gestrekt. Buig met een rechte rug iets naar voren.",
+     "o": 1,
+     "poort": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Achterkant van je bovenbeen rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Leg de hiel van deze kant op een lage bank, met je been bijna gestrekt. Buig met een rechte rug iets naar voren.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Bil rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Lig op je rug. Leg de enkel van deze kant op je andere knie. Trek je benen rustig naar je toe.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Bil rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Lig op je rug. Leg de enkel van deze kant op je andere knie. Trek je benen rustig naar je toe.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Blijf op je rug liggen",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Rustig ademen op je rug",
+     "sec": 60,
+     "hoe": "Adem rustig in door je neus en langzaam uit.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "bl": [
    {
@@ -703,13 +1672,132 @@ var TRAININGEN=[
   "min": 65,
   "doel": "Bovenlichaam trainen en de benen sparen voor dag 5.",
   "wu": [
-   "5 minuten rustig op de SkiErg",
-   "10 schoudercirkels, 10 keer scapula push-up (alleen de schouderbladen bewegen), 10 lichte rows",
-   "Opbouwen: lege stang x 10"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig op de SkiErg",
+     "sec": 300,
+     "hoe": "Trek beide handgrepen van boven naar je heupen en buig een beetje mee. Je moet gewoon kunnen praten.",
+     "o": 0,
+     "poort": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Schouders draaien",
+     "reps": "10 keer",
+     "hoe": "Draai je schouders in grote, rustige rondjes naar achteren.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Schouderbladen naar elkaar",
+     "reps": "10 keer",
+     "hoe": "Ga staan als bij een push-up, met rechte armen. Knijp je schouderbladen naar elkaar en duw ze weer uit elkaar. Je armen blijven recht.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Lichte row met dumbbell",
+     "reps": "10 keer per arm",
+     "hoe": "Pak een lichte dumbbell en steun met je andere hand op een bank. Trek de dumbbell naar je heup en laat hem rustig zakken.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Drukken met lege stang",
+     "reps": "10 keer",
+     "hoe": "Houd de stang voor je schouders en druk hem recht boven je hoofd. Dit is om warm te worden.",
+     "lift": "press",
+     "kg": 20,
+     "o": 1
+    }
+   ],
+   2
   ],
   "cd": [
-   "4 minuten rustig fietsen",
-   "Rekken: borst, schouders en rug (lats), 45 seconden per kant"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig uitfietsen",
+     "sec": 240,
+     "hoe": "Trap heel licht, zodat je hartslag rustig zakt.",
+     "o": 0
+    },
+    {
+     "s": "af",
+     "naam": "Borst rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Zet de onderarm van deze kant tegen een paal, met je elleboog op schouderhoogte. Draai je lichaam er rustig van weg.",
+     "o": 1,
+     "poort": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Borst rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Zet de onderarm van deze kant tegen een paal, met je elleboog op schouderhoogte. Draai je lichaam er rustig van weg.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Schouder rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Strek de arm van deze kant voor je borst langs. Trek hem met je andere hand rustig naar je toe.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Schouder rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Strek de arm van deze kant voor je borst langs. Trek hem met je andere hand rustig naar je toe.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Zijkant van je rug rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Houd met de hand van deze kant een paal vast. Zak met je billen naar achteren, tot je rek voelt.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Zijkant van je rug rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Houd met de hand van deze kant een paal vast. Zak met je billen naar achteren, tot je rek voelt.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "bl": [
    {
@@ -791,13 +1879,123 @@ var TRAININGEN=[
   "min": 65,
   "doel": "Uithoudingsvermogen op peil houden. Dit moet echt rustig.",
   "wu": [
-   "5 minuten stevig wandelen",
-   "10 beenzwaaien per kant, 10 uitvalspassen, 20 kuitheffingen",
-   "De eerste kilometer hoort extra rustig te zijn"
+   [
+    {
+     "s": "af",
+     "naam": "Stevig wandelen",
+     "sec": 300,
+     "hoe": "Wandel flink door, zodat je het warm krijgt.",
+     "o": 0,
+     "poort": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Been zwaaien",
+     "reps": "10 keer per been",
+     "hoe": "Houd je ergens aan vast. Zwaai één been rustig naar voren en naar achteren. Doe daarna je andere been.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Uitvalspas",
+     "reps": "10 keer, 5 per been",
+     "hoe": "Zet een grote stap naar voren. Zak tot je achterste knie bijna de grond raakt en stap terug. Wissel van been.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Op je tenen staan",
+     "reps": "20 keer",
+     "hoe": "Kom omhoog op je tenen en zak rustig terug. Houd je ergens aan vast als dat fijn is.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "cd": [
-   "5 minuten wandelen",
-   "Rekken: kuit, bovenbeen en heup, 45 seconden per kant"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig uitwandelen",
+     "sec": 300,
+     "hoe": "Wandel heel rustig, zodat je hartslag zakt.",
+     "o": 0
+    },
+    {
+     "s": "af",
+     "naam": "Kuit rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Zet je handen tegen de muur en het been van deze kant naar achteren. Houd die knie recht en je hiel op de grond.",
+     "o": 1,
+     "poort": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Kuit rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Zet je handen tegen de muur en het been van deze kant naar achteren. Houd die knie recht en je hiel op de grond.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je bovenbeen rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Sta op één been en houd je vast. Pak de voet van deze kant en trek je hiel naar je bil.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je bovenbeen rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Sta op één been en houd je vast. Pak de voet van deze kant en trek je hiel naar je bil.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "bl": [
    {
@@ -868,13 +2066,141 @@ var TRAININGEN=[
   "min": 65,
   "doel": "Beenkracht en conditie op peil houden.",
   "wu": [
-   "5 minuten rustig fietsen op de BikeErg",
-   "10 squats zonder gewicht, 10 uitvalspassen, 10 keer je heupen openen per kant",
-   "Opbouwen met de stang: 20 kg x 8, daarna 60 kg x 5"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig fietsen op de BikeErg",
+     "sec": 300,
+     "hoe": "Trap rustig. Je moet gewoon kunnen praten.",
+     "o": 0,
+     "poort": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Squat zonder gewicht",
+     "reps": "10 keer",
+     "hoe": "Zet je voeten op schouderbreedte. Zak door je knieën alsof je gaat zitten en kom weer omhoog.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Uitvalspas",
+     "reps": "10 keer, 5 per been",
+     "hoe": "Zet een grote stap naar voren. Zak tot je achterste knie bijna de grond raakt en stap terug. Wissel van been.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Knie optillen en naar buiten draaien",
+     "reps": "10 keer per been",
+     "hoe": "Sta op één been en houd je vast. Til je andere knie op tot heuphoogte, draai hem naar buiten en zet je voet weer neer.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Squat met lege stang",
+     "reps": "8 keer",
+     "hoe": "Leg de stang op je bovenrug. Zak rustig door je knieën en kom omhoog. Dit is om warm te worden.",
+     "lift": "squat",
+     "kg": 20,
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Squat met licht gewicht",
+     "reps": "5 keer",
+     "hoe": "Leg de stang op je bovenrug. Zak rustig door je knieën en kom omhoog. Dit is om warm te worden.",
+     "lift": "squat",
+     "kg": 60,
+     "o": 1
+    }
+   ],
+   2
   ],
   "cd": [
-   "4 minuten rustig fietsen",
-   "Rekken: heup, bovenbeen en bil, 45 seconden per kant"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig uitfietsen",
+     "sec": 240,
+     "hoe": "Trap heel licht, zodat je hartslag rustig zakt.",
+     "o": 0
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1,
+     "poort": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je bovenbeen rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Sta op één been en houd je vast. Pak de voet van deze kant en trek je hiel naar je bil.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je bovenbeen rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Sta op één been en houd je vast. Pak de voet van deze kant en trek je hiel naar je bil.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Bil rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Lig op je rug. Leg de enkel van deze kant op je andere knie. Trek je benen rustig naar je toe.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Bil rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Lig op je rug. Leg de enkel van deze kant op je andere knie. Trek je benen rustig naar je toe.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "bl": [
    {
@@ -950,13 +2276,126 @@ var TRAININGEN=[
   "min": 55,
   "doel": "Lopen afwisselen met Hyrox-oefeningen.",
   "wu": [
-   "6 minuten rustig op de BikeErg, daarna 2 minuten op de loopband op 8,5 km/u",
-   "10 squats, 10 uitvalspassen, 20 kuitheffingen",
-   "2 keer 20 seconden op 10,5 km/u, met een minuut wandelen ertussen"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig fietsen op de BikeErg",
+     "sec": 360,
+     "hoe": "Trap rustig. Je moet gewoon kunnen praten.",
+     "o": 0,
+     "poort": 1
+    },
+    {
+     "s": "af",
+     "naam": "Rustig hardlopen op de loopband",
+     "sec": 120,
+     "hoe": "Zet de loopband op 8,5 km/u.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Squat zonder gewicht",
+     "reps": "10 keer",
+     "hoe": "Zet je voeten op schouderbreedte. Zak door je knieën alsof je gaat zitten en kom weer omhoog.",
+     "o": 2
+    },
+    {
+     "s": "doe",
+     "naam": "Uitvalspas",
+     "reps": "10 keer, 5 per been",
+     "hoe": "Zet een grote stap naar voren. Zak tot je achterste knie bijna de grond raakt en stap terug. Wissel van been.",
+     "o": 2
+    },
+    {
+     "s": "doe",
+     "naam": "Op je tenen staan",
+     "reps": "20 keer",
+     "hoe": "Kom omhoog op je tenen en zak rustig terug. Houd je ergens aan vast als dat fijn is.",
+     "o": 2
+    },
+    {
+     "s": "af",
+     "naam": "Kort sneller lopen, 1 van 2",
+     "sec": 20,
+     "hoe": "Zet de loopband op 10,5 km/u en loop 20 seconden.",
+     "poort": 1,
+     "o": 2
+    },
+    {
+     "s": "af",
+     "naam": "Wandelen op de loopband",
+     "sec": 60,
+     "hoe": "Zet de loopband op 5 km/u. Zet hem in de laatste 10 tellen weer op 10,5.",
+     "o": 2
+    },
+    {
+     "s": "af",
+     "naam": "Kort sneller lopen, 2 van 2",
+     "sec": 20,
+     "hoe": "Loop 20 seconden op 10,5 km/u.",
+     "o": 2
+    }
+   ],
+   3
   ],
   "cd": [
-   "6 minuten wandelen op de loopband, 5 km/u",
-   "Rekken: kuit en heup, 45 seconden per kant"
+   [
+    {
+     "s": "af",
+     "naam": "Uitwandelen op de loopband",
+     "sec": 360,
+     "hoe": "Zet de loopband op 5 km/u, zonder helling.",
+     "o": 0
+    },
+    {
+     "s": "af",
+     "naam": "Kuit rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Zet je handen tegen de muur en het been van deze kant naar achteren. Houd die knie recht en je hiel op de grond.",
+     "o": 1,
+     "poort": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Kuit rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Zet je handen tegen de muur en het been van deze kant naar achteren. Houd die knie recht en je hiel op de grond.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "bl": [
    {
@@ -1019,13 +2458,142 @@ var TRAININGEN=[
   "min": 65,
   "doel": "Rug en heupen sterk houden.",
   "wu": [
-   "5 minuten rustig roeien",
-   "10 keer vooroverbuigen met rechte rug, 10 bruggetjes, 20 seconden plank per kant",
-   "Opbouwen met de stang: 60 kg x 5, daarna 80 kg x 5"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig roeien",
+     "sec": 300,
+     "hoe": "Duw eerst met je benen en trek dan met je armen. Je moet gewoon kunnen praten.",
+     "o": 0,
+     "poort": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Vooroverbuigen met rechte rug",
+     "reps": "10 keer",
+     "hoe": "Buig je knieën een beetje. Duw je billen naar achteren en buig voorover met een rechte rug. Kom weer rechtop.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Bruggetje",
+     "reps": "10 keer",
+     "hoe": "Lig op je rug met je voeten plat op de grond. Duw je heupen omhoog, knijp je billen samen en zak rustig terug.",
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Zijplank, linkerkant",
+     "sec": 20,
+     "hoe": "Lig op je linkerzij en steun op je onderarm. Til je heupen op, zodat je lichaam één rechte lijn is.",
+     "poort": 1,
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 5,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Zijplank, rechterkant",
+     "sec": 20,
+     "hoe": "Lig op je rechterzij en steun op je onderarm. Til je heupen op, zodat je lichaam één rechte lijn is.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Deadlift met licht gewicht",
+     "reps": "5 keer",
+     "hoe": "Zet je schenen tegen de stang. Rug recht. Kom rechtop staan en zet de stang rustig terug. Dit is om warm te worden.",
+     "lift": "deadlift",
+     "kg": 60,
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Deadlift, iets zwaarder",
+     "reps": "5 keer",
+     "hoe": "Zet je schenen tegen de stang. Rug recht. Kom rechtop staan en zet de stang rustig terug. Dit is om warm te worden.",
+     "lift": "deadlift",
+     "kg": 80,
+     "o": 1
+    }
+   ],
+   2
   ],
   "cd": [
-   "4 minuten rustig wandelen",
-   "Rekken: hamstrings en bil, 45 seconden per kant; 1 minuut rustig ademen op je rug"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig uitwandelen",
+     "sec": 240,
+     "hoe": "Wandel heel rustig, zodat je hartslag zakt.",
+     "o": 0
+    },
+    {
+     "s": "af",
+     "naam": "Achterkant van je bovenbeen rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Leg de hiel van deze kant op een lage bank, met je been bijna gestrekt. Buig met een rechte rug iets naar voren.",
+     "o": 1,
+     "poort": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Achterkant van je bovenbeen rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Leg de hiel van deze kant op een lage bank, met je been bijna gestrekt. Buig met een rechte rug iets naar voren.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Bil rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Lig op je rug. Leg de enkel van deze kant op je andere knie. Trek je benen rustig naar je toe.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Bil rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Lig op je rug. Leg de enkel van deze kant op je andere knie. Trek je benen rustig naar je toe.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Blijf op je rug liggen",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Rustig ademen op je rug",
+     "sec": 60,
+     "hoe": "Adem rustig in door je neus en langzaam uit.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "bl": [
    {
@@ -1100,13 +2668,132 @@ var TRAININGEN=[
   "min": 65,
   "doel": "Bovenlichaam trainen en de benen sparen voor dag 5.",
   "wu": [
-   "5 minuten rustig op de SkiErg",
-   "10 schoudercirkels, 10 keer scapula push-up (alleen de schouderbladen bewegen), 10 lichte rows",
-   "Opbouwen: lege stang x 10"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig op de SkiErg",
+     "sec": 300,
+     "hoe": "Trek beide handgrepen van boven naar je heupen en buig een beetje mee. Je moet gewoon kunnen praten.",
+     "o": 0,
+     "poort": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Schouders draaien",
+     "reps": "10 keer",
+     "hoe": "Draai je schouders in grote, rustige rondjes naar achteren.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Schouderbladen naar elkaar",
+     "reps": "10 keer",
+     "hoe": "Ga staan als bij een push-up, met rechte armen. Knijp je schouderbladen naar elkaar en duw ze weer uit elkaar. Je armen blijven recht.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Lichte row met dumbbell",
+     "reps": "10 keer per arm",
+     "hoe": "Pak een lichte dumbbell en steun met je andere hand op een bank. Trek de dumbbell naar je heup en laat hem rustig zakken.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Drukken met lege stang",
+     "reps": "10 keer",
+     "hoe": "Houd de stang voor je schouders en druk hem recht boven je hoofd. Dit is om warm te worden.",
+     "lift": "press",
+     "kg": 20,
+     "o": 1
+    }
+   ],
+   2
   ],
   "cd": [
-   "4 minuten rustig fietsen",
-   "Rekken: borst, schouders en rug (lats), 45 seconden per kant"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig uitfietsen",
+     "sec": 240,
+     "hoe": "Trap heel licht, zodat je hartslag rustig zakt.",
+     "o": 0
+    },
+    {
+     "s": "af",
+     "naam": "Borst rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Zet de onderarm van deze kant tegen een paal, met je elleboog op schouderhoogte. Draai je lichaam er rustig van weg.",
+     "o": 1,
+     "poort": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Borst rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Zet de onderarm van deze kant tegen een paal, met je elleboog op schouderhoogte. Draai je lichaam er rustig van weg.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Schouder rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Strek de arm van deze kant voor je borst langs. Trek hem met je andere hand rustig naar je toe.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Schouder rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Strek de arm van deze kant voor je borst langs. Trek hem met je andere hand rustig naar je toe.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Zijkant van je rug rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Houd met de hand van deze kant een paal vast. Zak met je billen naar achteren, tot je rek voelt.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Zijkant van je rug rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Houd met de hand van deze kant een paal vast. Zak met je billen naar achteren, tot je rek voelt.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "bl": [
    {
@@ -1181,13 +2868,123 @@ var TRAININGEN=[
   "min": 65,
   "doel": "Uithoudingsvermogen op peil houden. Dit moet echt rustig.",
   "wu": [
-   "5 minuten stevig wandelen",
-   "10 beenzwaaien per kant, 10 uitvalspassen, 20 kuitheffingen",
-   "De eerste kilometer hoort extra rustig te zijn"
+   [
+    {
+     "s": "af",
+     "naam": "Stevig wandelen",
+     "sec": 300,
+     "hoe": "Wandel flink door, zodat je het warm krijgt.",
+     "o": 0,
+     "poort": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Been zwaaien",
+     "reps": "10 keer per been",
+     "hoe": "Houd je ergens aan vast. Zwaai één been rustig naar voren en naar achteren. Doe daarna je andere been.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Uitvalspas",
+     "reps": "10 keer, 5 per been",
+     "hoe": "Zet een grote stap naar voren. Zak tot je achterste knie bijna de grond raakt en stap terug. Wissel van been.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Op je tenen staan",
+     "reps": "20 keer",
+     "hoe": "Kom omhoog op je tenen en zak rustig terug. Houd je ergens aan vast als dat fijn is.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "cd": [
-   "5 minuten wandelen",
-   "Rekken: kuit, bovenbeen en heup, 45 seconden per kant"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig uitwandelen",
+     "sec": 300,
+     "hoe": "Wandel heel rustig, zodat je hartslag zakt.",
+     "o": 0
+    },
+    {
+     "s": "af",
+     "naam": "Kuit rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Zet je handen tegen de muur en het been van deze kant naar achteren. Houd die knie recht en je hiel op de grond.",
+     "o": 1,
+     "poort": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Kuit rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Zet je handen tegen de muur en het been van deze kant naar achteren. Houd die knie recht en je hiel op de grond.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je bovenbeen rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Sta op één been en houd je vast. Pak de voet van deze kant en trek je hiel naar je bil.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je bovenbeen rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Sta op één been en houd je vast. Pak de voet van deze kant en trek je hiel naar je bil.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "bl": [
    {
@@ -1258,13 +3055,141 @@ var TRAININGEN=[
   "min": 65,
   "doel": "Beenkracht en conditie op peil houden.",
   "wu": [
-   "5 minuten rustig fietsen op de BikeErg",
-   "10 squats zonder gewicht, 10 uitvalspassen, 10 keer je heupen openen per kant",
-   "Opbouwen met de stang: 20 kg x 8, daarna 60 kg x 5"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig fietsen op de BikeErg",
+     "sec": 300,
+     "hoe": "Trap rustig. Je moet gewoon kunnen praten.",
+     "o": 0,
+     "poort": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Squat zonder gewicht",
+     "reps": "10 keer",
+     "hoe": "Zet je voeten op schouderbreedte. Zak door je knieën alsof je gaat zitten en kom weer omhoog.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Uitvalspas",
+     "reps": "10 keer, 5 per been",
+     "hoe": "Zet een grote stap naar voren. Zak tot je achterste knie bijna de grond raakt en stap terug. Wissel van been.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Knie optillen en naar buiten draaien",
+     "reps": "10 keer per been",
+     "hoe": "Sta op één been en houd je vast. Til je andere knie op tot heuphoogte, draai hem naar buiten en zet je voet weer neer.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Squat met lege stang",
+     "reps": "8 keer",
+     "hoe": "Leg de stang op je bovenrug. Zak rustig door je knieën en kom omhoog. Dit is om warm te worden.",
+     "lift": "squat",
+     "kg": 20,
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Squat met licht gewicht",
+     "reps": "5 keer",
+     "hoe": "Leg de stang op je bovenrug. Zak rustig door je knieën en kom omhoog. Dit is om warm te worden.",
+     "lift": "squat",
+     "kg": 60,
+     "o": 1
+    }
+   ],
+   2
   ],
   "cd": [
-   "4 minuten rustig fietsen",
-   "Rekken: heup, bovenbeen en bil, 45 seconden per kant"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig uitfietsen",
+     "sec": 240,
+     "hoe": "Trap heel licht, zodat je hartslag rustig zakt.",
+     "o": 0
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1,
+     "poort": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je bovenbeen rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Sta op één been en houd je vast. Pak de voet van deze kant en trek je hiel naar je bil.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je bovenbeen rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Sta op één been en houd je vast. Pak de voet van deze kant en trek je hiel naar je bil.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Bil rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Lig op je rug. Leg de enkel van deze kant op je andere knie. Trek je benen rustig naar je toe.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Bil rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Lig op je rug. Leg de enkel van deze kant op je andere knie. Trek je benen rustig naar je toe.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "bl": [
    {
@@ -1334,13 +3259,126 @@ var TRAININGEN=[
   "min": 55,
   "doel": "Lopen afwisselen met Hyrox-oefeningen.",
   "wu": [
-   "6 minuten rustig op de BikeErg, daarna 2 minuten op de loopband op 8,5 km/u",
-   "10 squats, 10 uitvalspassen, 20 kuitheffingen",
-   "2 keer 20 seconden op 10,5 km/u, met een minuut wandelen ertussen"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig fietsen op de BikeErg",
+     "sec": 360,
+     "hoe": "Trap rustig. Je moet gewoon kunnen praten.",
+     "o": 0,
+     "poort": 1
+    },
+    {
+     "s": "af",
+     "naam": "Rustig hardlopen op de loopband",
+     "sec": 120,
+     "hoe": "Zet de loopband op 8,5 km/u.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Squat zonder gewicht",
+     "reps": "10 keer",
+     "hoe": "Zet je voeten op schouderbreedte. Zak door je knieën alsof je gaat zitten en kom weer omhoog.",
+     "o": 2
+    },
+    {
+     "s": "doe",
+     "naam": "Uitvalspas",
+     "reps": "10 keer, 5 per been",
+     "hoe": "Zet een grote stap naar voren. Zak tot je achterste knie bijna de grond raakt en stap terug. Wissel van been.",
+     "o": 2
+    },
+    {
+     "s": "doe",
+     "naam": "Op je tenen staan",
+     "reps": "20 keer",
+     "hoe": "Kom omhoog op je tenen en zak rustig terug. Houd je ergens aan vast als dat fijn is.",
+     "o": 2
+    },
+    {
+     "s": "af",
+     "naam": "Kort sneller lopen, 1 van 2",
+     "sec": 20,
+     "hoe": "Zet de loopband op 10,5 km/u en loop 20 seconden.",
+     "poort": 1,
+     "o": 2
+    },
+    {
+     "s": "af",
+     "naam": "Wandelen op de loopband",
+     "sec": 60,
+     "hoe": "Zet de loopband op 5 km/u. Zet hem in de laatste 10 tellen weer op 10,5.",
+     "o": 2
+    },
+    {
+     "s": "af",
+     "naam": "Kort sneller lopen, 2 van 2",
+     "sec": 20,
+     "hoe": "Loop 20 seconden op 10,5 km/u.",
+     "o": 2
+    }
+   ],
+   3
   ],
   "cd": [
-   "6 minuten wandelen op de loopband, 5 km/u",
-   "Rekken: kuit en heup, 45 seconden per kant"
+   [
+    {
+     "s": "af",
+     "naam": "Uitwandelen op de loopband",
+     "sec": 360,
+     "hoe": "Zet de loopband op 5 km/u, zonder helling.",
+     "o": 0
+    },
+    {
+     "s": "af",
+     "naam": "Kuit rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Zet je handen tegen de muur en het been van deze kant naar achteren. Houd die knie recht en je hiel op de grond.",
+     "o": 1,
+     "poort": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Kuit rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Zet je handen tegen de muur en het been van deze kant naar achteren. Houd die knie recht en je hiel op de grond.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "bl": [
    {
@@ -1412,13 +3450,142 @@ var TRAININGEN=[
   "min": 65,
   "doel": "Rug en heupen sterk houden.",
   "wu": [
-   "5 minuten rustig roeien",
-   "10 keer vooroverbuigen met rechte rug, 10 bruggetjes, 20 seconden plank per kant",
-   "Opbouwen met de stang: 60 kg x 5, daarna 80 kg x 5"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig roeien",
+     "sec": 300,
+     "hoe": "Duw eerst met je benen en trek dan met je armen. Je moet gewoon kunnen praten.",
+     "o": 0,
+     "poort": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Vooroverbuigen met rechte rug",
+     "reps": "10 keer",
+     "hoe": "Buig je knieën een beetje. Duw je billen naar achteren en buig voorover met een rechte rug. Kom weer rechtop.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Bruggetje",
+     "reps": "10 keer",
+     "hoe": "Lig op je rug met je voeten plat op de grond. Duw je heupen omhoog, knijp je billen samen en zak rustig terug.",
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Zijplank, linkerkant",
+     "sec": 20,
+     "hoe": "Lig op je linkerzij en steun op je onderarm. Til je heupen op, zodat je lichaam één rechte lijn is.",
+     "poort": 1,
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 5,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Zijplank, rechterkant",
+     "sec": 20,
+     "hoe": "Lig op je rechterzij en steun op je onderarm. Til je heupen op, zodat je lichaam één rechte lijn is.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Deadlift met licht gewicht",
+     "reps": "5 keer",
+     "hoe": "Zet je schenen tegen de stang. Rug recht. Kom rechtop staan en zet de stang rustig terug. Dit is om warm te worden.",
+     "lift": "deadlift",
+     "kg": 60,
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Deadlift, iets zwaarder",
+     "reps": "5 keer",
+     "hoe": "Zet je schenen tegen de stang. Rug recht. Kom rechtop staan en zet de stang rustig terug. Dit is om warm te worden.",
+     "lift": "deadlift",
+     "kg": 80,
+     "o": 1
+    }
+   ],
+   2
   ],
   "cd": [
-   "4 minuten rustig wandelen",
-   "Rekken: hamstrings en bil, 45 seconden per kant; 1 minuut rustig ademen op je rug"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig uitwandelen",
+     "sec": 240,
+     "hoe": "Wandel heel rustig, zodat je hartslag zakt.",
+     "o": 0
+    },
+    {
+     "s": "af",
+     "naam": "Achterkant van je bovenbeen rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Leg de hiel van deze kant op een lage bank, met je been bijna gestrekt. Buig met een rechte rug iets naar voren.",
+     "o": 1,
+     "poort": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Achterkant van je bovenbeen rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Leg de hiel van deze kant op een lage bank, met je been bijna gestrekt. Buig met een rechte rug iets naar voren.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Bil rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Lig op je rug. Leg de enkel van deze kant op je andere knie. Trek je benen rustig naar je toe.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Bil rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Lig op je rug. Leg de enkel van deze kant op je andere knie. Trek je benen rustig naar je toe.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Blijf op je rug liggen",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Rustig ademen op je rug",
+     "sec": 60,
+     "hoe": "Adem rustig in door je neus en langzaam uit.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "bl": [
    {
@@ -1492,13 +3659,132 @@ var TRAININGEN=[
   "min": 65,
   "doel": "Bovenlichaam trainen en de benen sparen voor dag 5.",
   "wu": [
-   "5 minuten rustig op de SkiErg",
-   "10 schoudercirkels, 10 keer scapula push-up (alleen de schouderbladen bewegen), 10 lichte rows",
-   "Opbouwen: lege stang x 10"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig op de SkiErg",
+     "sec": 300,
+     "hoe": "Trek beide handgrepen van boven naar je heupen en buig een beetje mee. Je moet gewoon kunnen praten.",
+     "o": 0,
+     "poort": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Schouders draaien",
+     "reps": "10 keer",
+     "hoe": "Draai je schouders in grote, rustige rondjes naar achteren.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Schouderbladen naar elkaar",
+     "reps": "10 keer",
+     "hoe": "Ga staan als bij een push-up, met rechte armen. Knijp je schouderbladen naar elkaar en duw ze weer uit elkaar. Je armen blijven recht.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Lichte row met dumbbell",
+     "reps": "10 keer per arm",
+     "hoe": "Pak een lichte dumbbell en steun met je andere hand op een bank. Trek de dumbbell naar je heup en laat hem rustig zakken.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Drukken met lege stang",
+     "reps": "10 keer",
+     "hoe": "Houd de stang voor je schouders en druk hem recht boven je hoofd. Dit is om warm te worden.",
+     "lift": "press",
+     "kg": 20,
+     "o": 1
+    }
+   ],
+   2
   ],
   "cd": [
-   "4 minuten rustig fietsen",
-   "Rekken: borst, schouders en rug (lats), 45 seconden per kant"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig uitfietsen",
+     "sec": 240,
+     "hoe": "Trap heel licht, zodat je hartslag rustig zakt.",
+     "o": 0
+    },
+    {
+     "s": "af",
+     "naam": "Borst rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Zet de onderarm van deze kant tegen een paal, met je elleboog op schouderhoogte. Draai je lichaam er rustig van weg.",
+     "o": 1,
+     "poort": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Borst rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Zet de onderarm van deze kant tegen een paal, met je elleboog op schouderhoogte. Draai je lichaam er rustig van weg.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Schouder rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Strek de arm van deze kant voor je borst langs. Trek hem met je andere hand rustig naar je toe.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Schouder rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Strek de arm van deze kant voor je borst langs. Trek hem met je andere hand rustig naar je toe.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Zijkant van je rug rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Houd met de hand van deze kant een paal vast. Zak met je billen naar achteren, tot je rek voelt.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Zijkant van je rug rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Houd met de hand van deze kant een paal vast. Zak met je billen naar achteren, tot je rek voelt.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "bl": [
    {
@@ -1563,13 +3849,123 @@ var TRAININGEN=[
   "min": 65,
   "doel": "Uithoudingsvermogen op peil houden. Dit moet echt rustig.",
   "wu": [
-   "5 minuten stevig wandelen",
-   "10 beenzwaaien per kant, 10 uitvalspassen, 20 kuitheffingen",
-   "De eerste kilometer hoort extra rustig te zijn"
+   [
+    {
+     "s": "af",
+     "naam": "Stevig wandelen",
+     "sec": 300,
+     "hoe": "Wandel flink door, zodat je het warm krijgt.",
+     "o": 0,
+     "poort": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Been zwaaien",
+     "reps": "10 keer per been",
+     "hoe": "Houd je ergens aan vast. Zwaai één been rustig naar voren en naar achteren. Doe daarna je andere been.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Uitvalspas",
+     "reps": "10 keer, 5 per been",
+     "hoe": "Zet een grote stap naar voren. Zak tot je achterste knie bijna de grond raakt en stap terug. Wissel van been.",
+     "o": 1
+    },
+    {
+     "s": "doe",
+     "naam": "Op je tenen staan",
+     "reps": "20 keer",
+     "hoe": "Kom omhoog op je tenen en zak rustig terug. Houd je ergens aan vast als dat fijn is.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "cd": [
-   "5 minuten wandelen",
-   "Rekken: kuit, bovenbeen en heup, 45 seconden per kant"
+   [
+    {
+     "s": "af",
+     "naam": "Rustig uitwandelen",
+     "sec": 300,
+     "hoe": "Wandel heel rustig, zodat je hartslag zakt.",
+     "o": 0
+    },
+    {
+     "s": "af",
+     "naam": "Kuit rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Zet je handen tegen de muur en het been van deze kant naar achteren. Houd die knie recht en je hiel op de grond.",
+     "o": 1,
+     "poort": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Kuit rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Zet je handen tegen de muur en het been van deze kant naar achteren. Houd die knie recht en je hiel op de grond.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je bovenbeen rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Sta op één been en houd je vast. Pak de voet van deze kant en trek je hiel naar je bil.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je bovenbeen rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Sta op één been en houd je vast. Pak de voet van deze kant en trek je hiel naar je bil.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Volgende rekoefening",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, linkerkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1
+    },
+    {
+     "s": "rust",
+     "naam": "Wissel van kant",
+     "sec": 10,
+     "o": 1
+    },
+    {
+     "s": "af",
+     "naam": "Voorkant van je heup rekken, rechterkant",
+     "sec": 45,
+     "hoe": "Kniel op de knie van deze kant en zet je andere voet voor je. Duw je heup rustig naar voren, tot je rek voelt.",
+     "o": 1
+    }
+   ],
+   2
   ],
   "bl": [
    {
